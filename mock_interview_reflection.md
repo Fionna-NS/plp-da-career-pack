@@ -2,10 +2,11 @@
 
 ## Details
 
-- **Interviewer:** 1. Faith Audisa ,fellow PLP student
-                   2. Margret Wanjiku,Fellow PLP student 
+- **Interviewers:**
+ 1. Faith Audisa ,fellow PLP student
+ 2. Margret Wanjiku,Fellow PLP student 
 - **Date and length:** 8th, 20 minutes
-- **Format:** video call , [questions came from my  the interviewers' own
+- **Format:** video call , questions came from my  the interviewers' own
 
 ## What went well
 - I explained my capstone's channel finding clearly and led with the number (Referral users worth KES 7,229 vs KES 3,723 for Social
