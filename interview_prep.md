@@ -45,8 +45,6 @@ In my capstone I used the same approach on a smaller scale: when the monthly tre
 
 ## Behavioural questions (STAR)
 
-*Both stories below are drafts built from what happened during my capstone. Edit the details so they describe exactly what I did, and fill in the bracketed results.*
-
 ### Story 1: Delivering under a tight deadline
 
 **Situation.** I had two days to deliver a full capstone before Demo Day: cleaning, SQL, statistics, a dashboard, an executive summary and a presentation.
