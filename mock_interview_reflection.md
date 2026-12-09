@@ -2,30 +2,28 @@
 
 ## Details
 
-- **Interviewer:** [name and role, for example "Jane Doe, fellow PLP student" or "John Doe, data analyst mentor"]
-- **Date and length:** [date], 20 minutes
-- **Format:** [video call / in person], [questions came from my interview prep / the interviewer's own]
+- **Interviewer:** Faith Audisa ,fellow PLP student
+                   Margret Wanjiku,Fellow PLP student 
+- **Date and length:** 8th, 20 minutes
+- **Format:** video call , [questions came from my  the interviewers' own
 
 ## What went well
-
-[Be specific. Name two or three things, each with an example. For instance:]
-- [I explained my capstone's channel finding clearly and led with the number (Referral users worth KES 7,229 vs KES 3,723 for Social).]
-- [Describe something else the interviewer said or that you noticed.]
+- I explained my capstone's channel finding clearly and led with the number (Referral users worth KES 7,229 vs KES 3,723 for Social
+- I  talked about interest in data analytics to gender equality, community development and fairer decisions.
 
 ## What I will improve
 
-[Be honest and specific. Name two or three things, each tied to something that actually happened in the interview. For instance:]
-- [A question I struggled with, and what I said.]
-- [A habit, such as speaking too fast or not stating my answer first.]
+- Prepare numbers. I'll prepare two or three headline findings from the PesaPap project, such as budget split or cost per user, so I can quote them
+- Fix my wording. I'll write short bullet notes for the limitations answer: the outdated DB file, the gaps in the data, the synthetic data, and how I fixed each. I'll drop jargon I can't explain.
+- Check my setup first. I'll test audio and connection before starting, and practise answering my own KPI, audience and presentation questions out loud.
 
 ## Feedback I received
-
-[Quote or summarise the interviewer's feedback in your own words.]
+I gave a solid, honest interview with good fundamentals. Your answers need more structure, evidence and polish to stand out.
 
 ## Practice plan
 
 | Action | How often | By when |
 |---|---|---|
-| [Re-answer the question I struggled with, out loud, with a timer] | [3 times] | [date] |
-| [Practise the p-value and LEFT JOIN answers in 30 seconds each] | [daily] | [date] |
-| [Do another mock interview with a different person] | [once] | [date] |
+| [Re-answer the question I struggled with, out loud, with a timer] | [3 times] | [23rd] |
+| [Practise the p-value and LEFT JOIN answers in 30 seconds each] | [daily] | [19th] |
+| [Do another mock interview with a different person] | [Twice] | 17th] |
