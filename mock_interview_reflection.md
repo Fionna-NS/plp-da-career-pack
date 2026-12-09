@@ -3,9 +3,9 @@
 ## Details
 
 - **Interviewers:**
- 1. Faith Audisa ,fellow PLP student
+ 1. Faith Audisa ,Fellow PLP student
  2. Margret Wanjiku,Fellow PLP student 
-- **Date and length:** 8th, 20 minutes
+- **Date and length:** 8t hDecember 2026, 20 minutes
 - **Format:** video call , questions came from my  the interviewers' own
 
 ## What went well
