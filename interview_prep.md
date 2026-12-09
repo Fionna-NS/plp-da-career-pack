@@ -53,7 +53,7 @@ In my capstone I used the same approach on a smaller scale: when the monthly tre
 
 **Action.** I chose a dataset I already knew, my Week 5 PesaPap work, and extended its generator so the data had real patterns and quality problems to find. I wrote a plan that put the demo-critical pieces first (analysis, dashboard, slides, rehearsal) and the polish (README, repo clean-up) after. I built the work in order, from the cleaning function to SQL to the analysis and dashboard, and checked each result before building on it.
 
-**Result.** [Fill in what actually happened: for example, I had the analysis, dashboard and slides ready before the Demo Day slot, and the repo reproducible from a fresh clone.]
+**Result.**  I had the analysis, dashboard and slides ready before the Demo Day slot, and the repo reproducible from a fresh clone.
 
 ### Story 2: Catching a data error before it reached the report
 
